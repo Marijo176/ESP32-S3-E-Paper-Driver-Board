@@ -9,7 +9,8 @@
 ## Overview
 
 Custom ESP32-S3-based E-paper display driver board designed in KiCad for low-power display applications, wireless connectivity, and embedded system development.
-
+The board is specifically designed for the Good Display GDEY029T94 2.9-inch E-paper display, featuring a resolution of 296 × 128 pixels, an SSD1680 controller, and a 24-pin FPC interface.
+Display datasheet: https://files.seeedstudio.com/wiki/Other_Display/29-epaper/GDEY029T94.pdf
 
 ## Hardware Features
 
