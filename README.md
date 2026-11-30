@@ -72,13 +72,13 @@ The board includes an external power conversion circuit controlled by the E-pape
 ### Main Schematic
 
 <p align="center">
-  <img src="images/schematic.png" width="100%">
+  <img src="images/schematic1.png" width="100%">
 </p>
 
 ### E-Paper Driving Circuit
 
 <p align="center">
-  <img src="images/schematic-epaper.png" width="100%">
+  <img src="images/schematic2.png" width="100%">
 </p>
 
 
