@@ -1,0 +1,28 @@
+(version 1)
+
+(rule "FPC local clearance"
+    (condition "A.intersectsArea('FPC_CLEARANCE') && B.intersectsArea('FPC_CLEARANCE')")
+    (constraint clearance (min 0.15mm))
+)
+
+(rule "U2 local pad clearance"
+    (condition "A.Reference == 'U2' && B.Reference == 'U2'")
+    (constraint clearance (min 0.15mm))
+)
+
+(rule "J7 local pad clearance"
+    (condition "A.Reference == 'J7' && B.Reference == 'J7'")
+    (constraint clearance (min 0.15mm))
+)
+(rule "J7 local hole clearance"
+    (condition "A.Reference == 'J7' && B.Reference == 'J7'")
+    (constraint hole_clearance (min 0.15mm))
+)
+(rule "U1 thermal hole size"
+    (condition "A.Reference == 'U1' && A.Pad_Number == '41'")
+    (constraint hole_size (min 0.2mm))
+)
+(rule "U2 thermal hole size"
+    (condition "A.Reference == 'U2' && A.Pad_Number == '9'")
+    (constraint hole_size (min 0.2mm))
+)
