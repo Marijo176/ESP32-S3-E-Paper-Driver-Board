@@ -2726,39 +2726,52 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "ESD7104MUTAG:ESD7104MUTAG"
+		(symbol "Power_Protection:USBLC6-2SC6"
 			(pin_names
-				(offset 1.016)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U4"
-				(at -10.16 -11.176 0)
+			(property "Reference" "U"
+				(at 0.635 5.715 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
+					(justify left)
 				)
 			)
-			(property "Value" "ESD7104MUTAG"
-				(at -10.16 -8.636 0)
+			(property "Value" "USBLC6-2SC6"
+				(at 0.635 3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
+					(justify left)
 				)
 			)
-			(property "Footprint" "Library:IC_ESD7104MUTAG"
-				(at -61.976 29.21 0)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+				(at 1.27 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
+				(at 1.27 -8.255 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2766,11 +2779,11 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify bottom)
+					(justify left)
 				)
 			)
-			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/ESD7104MUTAG_onsemi.pdf"
-				(at -62.992 10.16 0)
+			(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2778,11 +2791,10 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify bottom)
 				)
 			)
-			(property "Description" "4ch Low Capacitance ESD Protection for High Speed Data Lines Consumer Grade Qualified"
-				(at -62.992 10.16 0)
+			(property "ki_keywords" "usb ethernet video"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2790,11 +2802,10 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify bottom)
 				)
 			)
-			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/ESD7104MUTAG_onsemi.pdf"
-				(at -63.246 19.304 0)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2802,97 +2813,239 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify bottom)
 				)
 			)
-			(property "MANUFACTURER" "onsemi"
-				(at -40.64 -2.794 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
+			(symbol "USBLC6-2SC6_0_0"
+				(circle
+					(center -1.524 0)
+					(radius 0.0001)
+					(stroke
+						(width 0.508)
+						(type default)
 					)
-					(justify bottom)
-				)
-			)
-			(property "MAXIMUM_PACKAGE_HEIGHT" "0.55mm"
-				(at -46.228 -2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
+					(fill
+						(type none)
 					)
-					(justify bottom)
 				)
-			)
-			(property "MPN" "ESD7104MUTAG"
-				(at -47.244 1.778 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
+				(circle
+					(center -0.508 2.032)
+					(radius 0.0001)
+					(stroke
+						(width 0.508)
+						(type default)
 					)
-					(justify bottom)
-				)
-			)
-			(property "PARTREV" "7"
-				(at -32.766 0.254 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
+					(fill
+						(type none)
 					)
-					(justify bottom)
 				)
-			)
-			(property "Package" "Package"
-				(at -45.466 -6.858 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
+				(circle
+					(center -0.508 -4.572)
+					(radius 0.0001)
+					(stroke
+						(width 0.508)
+						(type default)
 					)
-					(justify bottom)
-				)
-			)
-			(property "SOURCE_URL" "https://www.snapeda.com/parts/ESD7104MUTAG/Onsemi/view-part/"
-				(at -62.992 10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
+					(fill
+						(type none)
 					)
-					(justify bottom)
 				)
-			)
-			(property "STANDARD" "Manufacturer Recommendations"
-				(at -65.532 29.718 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
+				(circle
+					(center 0.508 2.032)
+					(radius 0.0001)
+					(stroke
+						(width 0.508)
+						(type default)
 					)
-					(justify bottom)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0.508 -4.572)
+					(radius 0.0001)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.524 -2.54)
+					(radius 0.0001)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
 				)
 			)
-			(symbol "ESD7104MUTAG_0_0"
+			(symbol "USBLC6-2SC6_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.54) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 0.508) (xy -1.016 0.508) (xy -1.524 1.524) (xy -2.032 0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -3.048) (xy -1.016 -3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 1.524) (xy -2.032 1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 -4.064) (xy -2.032 -4.064) (xy -1.524 -3.048) (xy -1.016 -4.064)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -1.143) (xy -0.508 -0.762) (xy 0.508 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy -0.508 2.032) (xy 0.508 2.032) (xy 0 1.524) (xy 0 -4.064) (xy -0.508 -4.572) (xy 0.508 -4.572)
+						(xy 0 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 -1.778) (xy -0.508 -1.778) (xy 0 -0.762) (xy 0.508 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 1.524) (xy 2.032 1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 -3.048) (xy 2.032 -3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 0.508) (xy 1.016 0.508) (xy 1.524 1.524) (xy 2.032 0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 -4.064) (xy 1.016 -4.064) (xy 1.524 -3.048) (xy 2.032 -4.064)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "USBLC6-2SC6_1_1"
 				(rectangle
-					(start -7.62 7.62)
-					(end 5.08 -10.16)
+					(start -2.54 2.794)
+					(end 2.54 -5.334)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -2901,149 +3054,134 @@
 						(type background)
 					)
 				)
+				(polyline
+					(pts
+						(xy -0.508 2.032) (xy -1.524 2.032) (xy -1.524 -4.572) (xy -0.508 -4.572)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 -4.572) (xy 1.524 -4.572) (xy 1.524 2.032) (xy 0.508 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 				(pin passive line
-					(at 10.16 5.08 180)
-					(length 5.08)
-					(name "I/O_1"
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "I/O1"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "1"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at 10.16 2.54 180)
-					(length 5.08)
-					(name "I/O_2"
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "2"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
-				(pin power_in line
-					(at 10.16 -7.62 180)
-					(length 5.08)
-					(name "GND"
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 2.54)
+					(name "I/O2"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "3"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at 10.16 0 180)
-					(length 5.08)
-					(name "I/O_4"
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "I/O2"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "4"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at 10.16 -2.54 180)
-					(length 5.08)
-					(name "I/O_5"
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "VBUS"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "5"
 						(effects
 							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 10.16 -7.62 180)
-					(length 5.08)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(symbol "ESD7104MUTAG_1_0"
-				(pin passive line
-					(at -12.7 2.54 0)
-					(length 5.08)
-					(name "I/O_9"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -12.7 5.08 0)
-					(length 5.08)
-					(name "I/O_10"
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "I/O1"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "10"
+					(number "6"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -5041,12 +5179,6 @@
 		(uuid "0763bfa5-c1e4-4e4c-a627-cf36a341fbd0")
 	)
 	(junction
-		(at 91.44 172.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0c69c89c-47f8-4b1e-9c06-a298a340fd3e")
-	)
-	(junction
 		(at 196.85 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5155,10 +5287,10 @@
 		(uuid "85e861a9-3ae7-40d0-a29b-8bc31cc2f49b")
 	)
 	(junction
-		(at 69.85 154.94)
+		(at 71.12 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "93b064e4-ff90-4d49-94b6-224a065d97cc")
+		(uuid "86439ae3-0357-4f34-82ed-7770a7c4c734")
 	)
 	(junction
 		(at 46.99 35.56)
@@ -5197,6 +5329,12 @@
 		(uuid "c93fa72e-e616-42a7-89ae-45d41f81ea69")
 	)
 	(junction
+		(at 71.12 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ce616acd-1d20-4456-8b0b-a1b2a522ff5c")
+	)
+	(junction
 		(at 194.31 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5207,12 +5345,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e31ae718-9803-4218-ac23-264b00512deb")
-	)
-	(junction
-		(at 55.88 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e4c8eb54-1c2f-4012-aa09-1ec11ecc14d2")
 	)
 	(junction
 		(at 106.68 24.13)
@@ -5247,10 +5379,6 @@
 		(uuid "98e49127-8b1c-4d18-9abb-1dcea4c38448")
 	)
 	(no_connect
-		(at 83.82 100.33)
-		(uuid "afd7b359-3b2c-4bd4-a82f-a03aa88355b9")
-	)
-	(no_connect
 		(at 44.45 101.6)
 		(uuid "bca49362-6f8f-43d1-9230-ef23015ebf84")
 	)
@@ -5266,10 +5394,6 @@
 		(at 44.45 99.06)
 		(uuid "d926fb11-7312-44a8-893d-b3c3a1b47070")
 	)
-	(no_connect
-		(at 83.82 102.87)
-		(uuid "ef85e870-6ec6-4eb9-bab2-75f4a4adaa27")
-	)
 	(wire
 		(pts
 			(xy 25.4 109.22) (xy 25.4 111.76)
@@ -5279,6 +5403,16 @@
 			(type default)
 		)
 		(uuid "00367b9e-8af8-43b9-a8e0-256a22397f30")
+	)
+	(wire
+		(pts
+			(xy 71.12 97.79) (xy 71.12 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "009ec42c-fe66-48cc-a81f-f059ebe24eb9")
 	)
 	(wire
 		(pts
@@ -5389,6 +5523,16 @@
 			(type default)
 		)
 		(uuid "0c811631-d255-43c4-ae5e-cf785304cd11")
+	)
+	(wire
+		(pts
+			(xy 71.12 113.03) (xy 71.12 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "105cf618-99f4-44d2-a5be-9d0ed6f013cf")
 	)
 	(wire
 		(pts
@@ -5512,6 +5656,16 @@
 	)
 	(wire
 		(pts
+			(xy 82.55 97.79) (xy 71.12 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d1b9046-90f0-48ee-ab81-a75d42b95086")
+	)
+	(wire
+		(pts
 			(xy 198.12 24.13) (xy 201.93 24.13)
 		)
 		(stroke
@@ -5519,16 +5673,6 @@
 			(type default)
 		)
 		(uuid "1ecaf21a-d4c7-46b4-a6b8-72c3bb863815")
-	)
-	(wire
-		(pts
-			(xy 69.85 143.51) (xy 69.85 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1f5f3cb5-3aa8-440c-89fb-330d787dbca7")
 	)
 	(wire
 		(pts
@@ -5569,16 +5713,6 @@
 			(type default)
 		)
 		(uuid "22bc4e30-46b1-46a4-bb57-4e4fb9f1aa26")
-	)
-	(wire
-		(pts
-			(xy 55.88 73.66) (xy 55.88 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "239e24dd-51fc-43d6-9864-82cbbe7b7524")
 	)
 	(wire
 		(pts
@@ -5629,16 +5763,6 @@
 			(type default)
 		)
 		(uuid "2ea34372-f482-4b8b-8541-ce756080929f")
-	)
-	(wire
-		(pts
-			(xy 55.88 78.74) (xy 64.77 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ef69b88-2713-4ac9-aeac-8a67968a55af")
 	)
 	(wire
 		(pts
@@ -5852,6 +5976,16 @@
 	)
 	(wire
 		(pts
+			(xy 82.55 104.14) (xy 82.55 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "553357a6-90e3-4ab9-bd64-8115ccf626ea")
+	)
+	(wire
+		(pts
 			(xy 44.45 91.44) (xy 45.72 91.44)
 		)
 		(stroke
@@ -5922,16 +6056,6 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 113.03) (xy 58.42 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5af95d8d-43c9-415d-9664-c5a0bbd81623")
-	)
-	(wire
-		(pts
 			(xy 231.14 24.13) (xy 217.17 24.13)
 		)
 		(stroke
@@ -5992,6 +6116,16 @@
 	)
 	(wire
 		(pts
+			(xy 71.12 104.14) (xy 72.39 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68bbdaa9-edc6-454a-8918-7c1941ca70a2")
+	)
+	(wire
+		(pts
 			(xy 46.99 68.58) (xy 46.99 71.12)
 		)
 		(stroke
@@ -5999,6 +6133,16 @@
 			(type default)
 		)
 		(uuid "69eb1116-1e01-48dd-8e61-2eaccbfa5668")
+	)
+	(wire
+		(pts
+			(xy 77.47 96.52) (xy 77.47 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ae4b0f1-1b9d-48cc-9f71-8315d1efc8da")
 	)
 	(wire
 		(pts
@@ -6172,16 +6316,6 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 172.72) (xy 91.44 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "87c7316e-0578-40a8-aa35-d939340f7fc0")
-	)
-	(wire
-		(pts
 			(xy 256.54 19.05) (xy 256.54 21.59)
 		)
 		(stroke
@@ -6242,6 +6376,16 @@
 	)
 	(wire
 		(pts
+			(xy 82.55 106.68) (xy 82.55 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9086c7de-8013-4005-981d-6d918b620ad4")
+	)
+	(wire
+		(pts
 			(xy 223.52 78.74) (xy 223.52 76.2)
 		)
 		(stroke
@@ -6259,6 +6403,16 @@
 			(type default)
 		)
 		(uuid "946b692b-1e08-4079-9b79-b5a3775c369e")
+	)
+	(wire
+		(pts
+			(xy 68.58 104.14) (xy 71.12 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9501f947-5367-4435-bbdd-2a5deb07301c")
 	)
 	(wire
 		(pts
@@ -6452,16 +6606,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 113.03) (xy 58.42 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae67a2c4-ca24-445d-9bed-46e19815b98f")
-	)
-	(wire
-		(pts
 			(xy 228.6 41.91) (xy 231.14 41.91)
 		)
 		(stroke
@@ -6552,6 +6696,16 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 106.68) (xy 71.12 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7732ecf-e99d-40e7-82f7-30777d587063")
+	)
+	(wire
+		(pts
 			(xy 118.11 26.67) (xy 118.11 27.94)
 		)
 		(stroke
@@ -6629,6 +6783,16 @@
 			(type default)
 		)
 		(uuid "c08381fc-cc4a-4bda-9178-43db020c6466")
+	)
+	(wire
+		(pts
+			(xy 77.47 114.3) (xy 77.47 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c11d60c9-f581-450e-b432-6fdda05a2819")
 	)
 	(wire
 		(pts
@@ -6732,6 +6896,16 @@
 	)
 	(wire
 		(pts
+			(xy 82.55 113.03) (xy 71.12 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0046060-c0a7-41f8-901c-bd45d692d77e")
+	)
+	(wire
+		(pts
 			(xy 45.72 86.36) (xy 45.72 85.09)
 		)
 		(stroke
@@ -6819,16 +6993,6 @@
 			(type default)
 		)
 		(uuid "dd4e0cee-8e66-4226-a2f3-14ecbb911c55")
-	)
-	(wire
-		(pts
-			(xy 91.44 177.8) (xy 91.44 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "def29ff8-649b-4ba8-87fb-6e783c7b3753")
 	)
 	(wire
 		(pts
@@ -6922,7 +7086,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 172.72) (xy 111.76 172.72)
+			(xy 63.5 172.72) (xy 111.76 172.72)
 		)
 		(stroke
 			(width 0)
@@ -6932,7 +7096,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 78.74) (xy 55.88 78.74)
+			(xy 44.45 78.74) (xy 64.77 78.74)
 		)
 		(stroke
 			(width 0)
@@ -6949,6 +7113,16 @@
 			(type default)
 		)
 		(uuid "f2e9e269-3eaf-4161-a4fd-8b99fbade09e")
+	)
+	(wire
+		(pts
+			(xy 71.12 106.68) (xy 72.39 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f440dc06-759e-47dc-b6cf-1d4709b71c24")
 	)
 	(wire
 		(pts
@@ -7157,30 +7331,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "SD_DAT1"
-		(shape input)
-		(at 69.85 143.51 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2331ebd3-19ee-4ca6-acce-e3da83d1f9e4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 69.85 132.542 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -7397,30 +7547,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "CC2"
-		(shape input)
-		(at 60.96 107.95 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "45feee3d-709a-4795-8c6e-c01c55a63ec4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 54.2253 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -7688,30 +7814,6 @@
 			)
 		)
 	)
-	(global_label "CC1"
-		(shape input)
-		(at 62.23 76.2 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6e01b0c7-a172-4ca1-85c8-cc10c56384d5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.23 69.4653 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "SPI_MISO"
 		(shape input)
 		(at 109.22 86.36 180)
@@ -7797,30 +7899,6 @@
 		(uuid "80a3238c-6625-44cd-b89b-e13dc553a16d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 221.2605 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "CC1"
-		(shape input)
-		(at 60.96 105.41 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "82c13839-8ed1-4106-abfc-e691e883ca49")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 54.2253 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8002,7 +8080,7 @@
 	)
 	(global_label "USB_D_N"
 		(shape input)
-		(at 60.96 100.33 180)
+		(at 68.58 104.14 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8012,7 +8090,7 @@
 		)
 		(uuid "951f0cbd-9c11-4e46-95e3-5bbcb447f22f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 49.6291 100.33 0)
+			(at 57.2491 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8050,7 +8128,7 @@
 	)
 	(global_label "USB_D_P"
 		(shape input)
-		(at 60.96 102.87 180)
+		(at 68.58 106.68 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8060,7 +8138,7 @@
 		)
 		(uuid "9d2d2bba-bd00-4798-95c0-8c8e29c6df8a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 49.6896 102.87 0)
+			(at 57.3096 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8264,30 +8342,6 @@
 			)
 		)
 	)
-	(global_label "CC2"
-		(shape input)
-		(at 55.88 73.66 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d3e08dc8-fb5e-4b4b-a23c-a1ed8b72e24c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 55.88 66.9253 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "IO1"
 		(shape input)
 		(at 228.6 26.67 180)
@@ -8357,30 +8411,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "SD_DAT2"
-		(shape input)
-		(at 91.44 177.8 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d9d57b21-0b37-4839-ab26-19a0e83704bf")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 91.44 188.768 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -11052,7 +11082,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 58.42 115.57 0)
+		(at 77.47 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11063,7 +11093,7 @@
 		(fields_autoplaced yes)
 		(uuid "629ccf7b-daba-40dd-a6ed-c4b19af17f57")
 		(property "Reference" "#PWR012"
-			(at 58.42 121.92 0)
+			(at 77.47 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11074,7 +11104,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 58.42 120.65 0)
+			(at 77.47 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11084,7 +11114,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 115.57 0)
+			(at 77.47 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11095,7 +11125,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 115.57 0)
+			(at 77.47 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11106,7 +11136,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 58.42 115.57 0)
+			(at 77.47 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13242,6 +13272,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 77.47 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bc473ec8-c7ef-4153-80d6-f65d574001d7")
+		(property "Reference" "#PWR046"
+			(at 77.47 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 77.978 92.202 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 77.47 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 77.47 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 77.47 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3947ff04-0500-4327-9b45-1401558707dd")
+		)
+		(instances
+			(project "ESP32-S3-E-Paper-Driver-Board"
+				(path "/8abf8df3-9a54-40c7-94a5-46211537e3b9"
+					(reference "#PWR046")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:L")
 		(at 214.63 76.2 90)
 		(unit 1)
@@ -13717,6 +13824,104 @@
 		)
 	)
 	(symbol
+		(lib_id "Power_Protection:USBLC6-2SC6")
+		(at 77.47 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ccfeb857-93eb-4d65-b170-21efa0b5557d")
+		(property "Reference" "U3"
+			(at 79.1211 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "USBLC6-2SC6"
+			(at 79.1211 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(at 78.74 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
+			(at 78.74 112.395 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
+			(at 77.47 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "b46cc6be-5a61-4dda-83d4-379731d97092")
+		)
+		(pin "6"
+			(uuid "96d1a8cf-eb8f-4c45-8175-6b57fd406a2c")
+		)
+		(pin "5"
+			(uuid "72beff9c-9705-482f-8349-be1dc64bd42c")
+		)
+		(pin "1"
+			(uuid "31644375-ae49-4cf2-9df3-01b87d0846d8")
+		)
+		(pin "2"
+			(uuid "f9fe1e63-3b8a-4ed9-9930-c22ece05dce4")
+		)
+		(pin "4"
+			(uuid "6c984c96-fa81-4639-9de5-c0c76b12372f")
+		)
+		(instances
+			(project "ESP32-S3-E-Paper-Driver-Board"
+				(path "/8abf8df3-9a54-40c7-94a5-46211537e3b9"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 97.79 160.02 0)
 		(unit 1)
@@ -13949,205 +14154,6 @@
 		)
 	)
 	(symbol
-		(lib_id "ESD7104MUTAG:ESD7104MUTAG")
-		(at 71.12 105.41 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cff1597a-f511-4aa0-81f4-0e80f0096528")
-		(property "Reference" "U4"
-			(at 77.724 120.142 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "ESD7104MUTAG"
-			(at 66.802 117.602 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Library:IC_ESD7104MUTAG"
-			(at 133.096 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/ESD7104MUTAG_onsemi.pdf"
-			(at 134.112 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description" "4ch Low Capacitance ESD Protection for High Speed Data Lines Consumer Grade Qualified"
-			(at 134.112 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/ESD7104MUTAG_onsemi.pdf"
-			(at 134.366 86.106 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "onsemi"
-			(at 111.76 108.204 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "0.55mm"
-			(at 117.348 107.442 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "ESD7104MUTAG"
-			(at 118.364 103.632 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "PARTREV" "7"
-			(at 103.886 105.156 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" "Package"
-			(at 116.586 112.268 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/ESD7104MUTAG/Onsemi/view-part/"
-			(at 134.112 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "STANDARD" "Manufacturer Recommendations"
-			(at 136.652 75.692 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(pin "4"
-			(uuid "3eae321b-5913-4633-99f0-23b7bd9e46d8")
-		)
-		(pin "3"
-			(uuid "f21350db-08f2-42c6-b7fd-96da9777c929")
-		)
-		(pin "2"
-			(uuid "03b8234f-ec6a-4366-aa5c-210c3e7fca67")
-		)
-		(pin "5"
-			(uuid "fed670ce-d20f-4772-b539-b63e2cc56d69")
-		)
-		(pin "1"
-			(uuid "f2493a41-f9d0-404f-b6b4-215a290df41a")
-		)
-		(pin "8"
-			(uuid "cc37a1ed-019d-4c1b-81ea-065e4bf41f8e")
-		)
-		(pin "10"
-			(uuid "67b6c031-f671-4d8f-ab1c-d2ca2de59428")
-		)
-		(pin "9"
-			(uuid "72f8417a-69cc-4bb4-aa6e-b467556ad753")
-		)
-		(instances
-			(project "ESP32-S3-E-Paper-Driver-Board"
-				(path "/8abf8df3-9a54-40c7-94a5-46211537e3b9"
-					(reference "U4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 64.77 87.63 0)
 		(unit 1)
@@ -14157,7 +14163,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d386ce20-15b0-4635-8b13-a5a6f0bb5f72")
 		(property "Reference" "#PWR010"
 			(at 64.77 93.98 0)
@@ -14171,7 +14176,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 64.77 92.71 0)
+			(at 64.77 91.948 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
